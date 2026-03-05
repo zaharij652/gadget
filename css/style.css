@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.conteiner{
+    width: 100%;
+}
+#burger{
+    display: none;
+}
+body{
+    background: linear-gradient(135deg, #0a0a0f 0%, #141426 45%, #0d0d15 100%);
+}
+.list{
+    list-style-type: none;
+}
+.item__link{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+.item__link:hover{
+    transition: 0s;
+    color: #7a3cff;
+    text-decoration: underline;
+}
+.main{
+    width: 100%;
+}
+.block{
+    width: 100%;
+    height: 10vh;
+    background-image: url(../img/zagovolog.png);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+    padding: 300px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.block__title{
+    color: white;
+}
+.block__text{
+    color: white;
+}
+.block__button{
+    width: 250px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top: 10px;
+    background: linear-gradient(90deg, #b08cff, #7a3cff);
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+}
+.box{
+    width: 100%;
+    height: 45%;
+    display: block;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.box::after{
+    content: "";
+    width: 100%;
+    top: -8px;
+    height: 3px;
+    background: linear-gradient(90deg, #b08cff, #7a3cff);
+    position: absolute;
+}
+
+.box__title{
+    width: 100%;
+    color: white;
+    font-size: 26px;
+}
+.box__section{
+    width: 100%;
+    height: 40%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 5px;
+}
+.section__content{
+    width: 15%;
+    margin-top: 5px;
+    box-shadow: 1px 3px 15px #b08cff;
+    border-radius: 10px;
+    text-align: center;
+}
+.section__content:hover{
+    transform: scale(1.1);
+    transition: 1s ease;
+}
+.content__photo{
+    width: 100%;
+    height: 50%;
+    border-radius: 10px;
+}
+section{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.content__title{
+    color: #7a3cff;
+    margin-top: 10px;
+}
+.content__text{
+    color: white;
+    margin-top: 15px;
+}
+.section__conteiner{
+    width: 100%;
+    background: #141426 ;
+    background: linear-gradient(70deg, #141426  0%, #272737 100%);
+}
+.conteiner__title{
+    color: #7a3cff;
+    margin-top: 10px;
+    text-align: center;
+}
+.conteiner__section{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.section__element{
+    width: 24%;
+    background-color: #141426;
+    border-radius: 10px;
+}
+.section__element:hover{
+    transform: scale(1.1);
+    box-shadow: 1px 3px 15px #b08cff;
+    transition: 1s;
+}
+.element__headeing{
+    width: calc(100% - 20px);
+    color: #7a3cff;
+    margin-top: 10px;
+    margin: 10px;
+}
+.element__paragraph{
+    width: calc(100% - 20px);
+    color: white;
+    margin-top: 15px;
+    margin: 10px;
+}
+.section__block{
+    width: 100%;
+    display: block;
+    position: relative;
+    padding-top: 5px;
+    display: flex;
+    justify-content: center;
+}
+.section__block::before{
+    content: "";
+    width: 100%;
+    height: 3px;
+    position: absolute;
+    top: 100%;
+    background: linear-gradient(90deg, #b08cff, #7a3cff);
+}
+.section__block::after{
+    content: "";
+    width: 100%;
+    height: 3px;
+    position: absolute;
+    background: linear-gradient(90deg, #b08cff, #7a3cff);
+}
+.block__box{
+    width: 50%;
+}
+.block__title{
+    width: calc(100% - 20px);
+    color: #7a3cff;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 32px;
+}
+.block__text{
+    color: white;
+    margin-top: 15px;
+    text-align: center;
+}
+.footer{
+    width: calc(100% - 20px);
+    margin-top: 15px;
+}
+.text--span{
+    color: #7a3cff;
+}
+.footer__text{
+    color:white;
+    text-align: center;
+}

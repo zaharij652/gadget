@@ -1,0 +1,83 @@
+@media screen and (max-width: 550px) {
+  #burger{
+    display: none;
+  }
+  label{
+    display: none;
+    cursor: pointer;
+    width: 32px;
+    height: 24px;
+    position: relative;
+  }
+  label span, label span::before, label span::after{
+    content: "";
+    position: absolute;
+    width: 32px;
+    height: 4px;
+    background: linear-gradient(90deg, #b08cff, #7a3cff);
+    border-radius: 3px;
+    transition: 0.35s ease;
+    box-shadow: 0 0 8px rgba(146, 96, 255, 0.6);
+  }
+  label span {
+    top: 10px;
+  }
+  label span::before{
+    top: -10px;
+  }
+  label span::after{
+    top: 10px;
+  }
+  nav ul {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    width: 80%;
+    flex-direction: column;
+    gap: 25px;
+    padding: 25px;
+    background: rgba(20, 20, 40, 0.6);
+    backdrop-filter: blur(14px);
+    border-radius: 16px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+  }
+  label {
+    display: block;
+  }
+  #burger:checked ~ nav ul{
+    display: flex;
+    z-index: 100;
+  }
+  #burger:checked + label span{
+    background: transparent;
+    box-shadow: none;
+  }
+  #burger:checked + label span::before{
+    transform: rotate(45deg);
+    top: 0;
+  }
+  #burger:checked + label span::after{
+    transform: rotate(-45deg);
+    top: 0;
+  }
+  .block{
+    padding: 300px 0;
+  }
+  .box__section{
+    flex-direction: column;
+  }
+  .section__content{
+    width: calc(100% - 10px);
+    margin: 0 auto;
+    margin-top: 10px;
+  }
+  .conteiner__section{
+    flex-direction: column;
+    padding-top: 20px;
+  }
+  .section__element{
+    width: 85%;
+    margin-top: 10px;
+  }
+}

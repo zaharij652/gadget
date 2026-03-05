@@ -1,0 +1,31 @@
+@media screen and (min-width: 551px) and (max-width: 1079px) {
+    .conteiner{
+        height: 400vh;
+    }
+    .list{
+        display: flex;
+        justify-content: space-around;
+    }
+    .block{
+        padding: 200px 0;
+    }
+    .box__section{
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .section__content:nth-child(1), .section__content:nth-child(4){
+        width: 100%;
+        height: max-content;
+        padding: 30px;
+    }
+    .section__content{
+        width: 45%;
+    }
+    .conteiner__section{
+        flex-wrap: wrap;
+    }
+    .section__element{
+        width: calc(100% / 2.2 - 10px);
+        margin-top: 10px;
+    }
+}

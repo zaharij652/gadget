@@ -1,0 +1,6 @@
+@media screen and (min-width: 1080px) {
+    .list{
+        display: flex;
+        justify-content: space-around;
+    }
+}
